@@ -1,4 +1,4 @@
-const m = document.getElementById("menu");
+const m = document.getElementById("menu1");
 const burger = document.getElementById("burger");
 
 burger.onclick = () => m.classList.toggle("open");
