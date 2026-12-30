@@ -1,77 +1,161 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="it">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#d9ddcf">
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="#d9ddcf" name="theme-color" />
     <title>Carolina Camurati | Psicologa e Psicoterapeuta</title>
-    <link rel="stylesheet" href="style.css">
+    <link href="style/style.css" rel="stylesheet" />
   </head>
   <body>
-    <header class="top"><a class="brand" href="#inizio">✳ <span>CAROLINA<br>CAMURATI</span></a><button class="menu" aria-label="Apri menu" aria-expanded="false">☰</button>
+    <header class="top"><a class="brand" href="#inizio">✳ <span>CAROLINA<br />CAMURATI</span></a><button aria-expanded="false" aria-label="Apri menu" class="menu">☰</button>
       <nav id="nav"><a href="#bio">Bio</a><a href="#progetti">Progetti</a><a href="#ricerche">Ricerche</a><a href="#clinica">Clinica e Studio</a><a href="#contatti">Contatti</a></nav>
     </header>
     <main id="inizio">
       <section class="hero">
         <div class="hero-copy"><span class="eyebrow">PSICHE · SIMBOLO · TRASFORMAZIONE</span>
-          <h1>Le forme<br>dell’<em>invisibile</em></h1>
-          <p>Uno spazio di incontro tra pratica clinica, ricerca e immaginazione. Per esplorare ciò che ci attraversa e ciò che possiamo diventare.</p><a class="text-link" href="#bio">Percorsi e Visioni<span>↗</span></a>
+          <h1>Le forme<br />dell’<em>invisibile</em></h1>
+          <p>Uno spazio di incontro tra pratica clinica, ricerca e immaginazione. Per esplorare ciò che ci attraversa e ciò che possiamo diventare.</p><a class="text-link" href="#bio">Esplora <span>↗</span></a>
         </div>
-        <div class="hero-art" role="img" aria-label="Incisione esoterica di un sole con orbite e lune"></div>
+        <div aria-label="Incisione esoterica di un sole con orbite e lune" class="hero-art" role="img"></div>
         <!--<div class="hero-foot">UN ARCHIVIO DI PERCORSI E VISIONI <span>SCORRI PER ESPLORARE ↓</span></div>-->
       </section>
       <section class="intro" id="bio">
         <div class="section-num">01 / BIO</div>
-        <div><span class="eyebrow">CHI SONO</span>
-          <h2>Abitare le domande,<br><em>attraversare le soglie</em></h2>
-		  <p>
-		  Sono Carolina Camurati, psicologa clinica e psicoterapeuta ad orientamento junghiano a Milano.<br>Ho studiato Psicologia clinico-dinamica all’Università degli Studi di Padova e ho proseguito la formazione presso il Centro Italiano di Psicologia Analitica (CIPA) di Milano.</p>
+        <div>
+			<!--<span class="eyebrow">CHI SONO</span>-->
+          <h2>Abitare le domande,<br /><em>attraversare le soglie</em></h2>
+          <p>Sono Carolina Camurati, psicologa clinica e psicoterapeuta ad orientamento junghiano a Milano.<br>Ho studiato Psicologia clinico-dinamica all’Università degli Studi di Padova e ho proseguito la formazione presso il Centro Italiano di Psicologia Analitica (CIPA) di Milano.</p>
 		  <p>Il mio percorso professionale attraversa contesti clinici e sociali differenti, con un interesse per le dimensioni della fragilità, dell’identità e della trasformazione personale.</p>
-		  <a class="text-link" href="#contatti">Iniziamo un dialogo ↗</a>
-        </div><img src="assets/img_bio.jpg" alt="Jung" loading="lazy">
+          <p>Il mio lavoro nasce dall’ascolto e dal desiderio di intrecciare sguardi differenti: la dimensione umana, il pensiero critico e il linguaggio dei simboli.</p><a class="text-link" href="#contatti">Iniziamo un dialogo ↗</a>
+        </div><img alt="Disegno a grafite di forme circolari intrecciate" loading="lazy" src="assets/img_bio.jpg" />
       </section>
       <section class="index" id="progetti">
         <div class="section-num">02 / PROGETTI</div>
-        <div class="index-heading"><span class="eyebrow">PERCORSI APERTI</span>
-          <h2>Un universo<br><em>in movimento.</em></h2>
+        <div class="index-heading">
+		<!--<span class="eyebrow">PERCORSI APERTI</span>-->
+          <h2>Un universo<br /><em>in movimento</em></h2>
         </div>
-        <div class="cards"><a class="card" href="#contatti">
-            <div class="card-image symbol"><img src="assets/IMG_20261227_154107_168.jpg" alt="Simbolo geometrico circolare in bianco e nero" loading="lazy"></div>
-            <div class="card-meta">SALUTE MENTALE <span>↗</span></div>
-            <!--<h3>Progetti</h3>-->
-            <p>Esperienze in servizi psichiatrici ospedalieri e territoriali in Veneto e Lombardia, tra cui il Servizio Psichiatrico di Diagnosi e Cura dell’Ospedale Sant’Antonio di Padova.</p>
-          </a><a class="card" href="#ricerche">
-            <div class="card-image sun"><img src="assets/IMG_20261227_154101_411.jpg" alt="Nove soli illustrati in stile antico" loading="lazy"></div>
-            <div class="card-meta">DIPENDENZE <span>↗</span></div>
-            <!--<h3>Ricerche</h3>-->
-            <p>Esperienza clinica nel servizio per le dipendenze La Nave della Casa Circondariale di San Vittore a Milano.</p>
-          </a><a class="card" href="#clinica">
-            <div class="card-image rings"><img src="assets/IMG_20261227_154103_352.jpg" alt="Anelli disegnati a mano" loading="lazy"></div>
-            <div class="card-meta">FRAGILIT&Agrave; E MEMORIA <span>↗</span></div>
-            <!--<h3>Clinica e Studio</h3>-->
-            <p>Collaborazione con i Centri Sollievo dell’Ordine di Malta a Venezia e Milano, con attività di stimolazione cognitiva per persone con demenza e nelle prime fasi dell’Alzheimer.</p>
+        <div class="carousel-wrapper">
+          <div class="carousel-controls"><span class="carousel-label">PERCORSI APERTI</span>
+            <div class="carousel-buttons"><button aria-controls="projects-carousel" aria-label="Progetto precedente" class="carousel-prev" type="button">←</button><button aria-controls="projects-carousel" aria-label="Progetto successivo" class="carousel-next" type="button">→</button></div>
+          </div>
+          <div aria-label="Progetti" aria-roledescription="carosello" class="cards" id="projects-carousel" role="region" tabindex="0"><a aria-haspopup="dialog" class="card" data-detail="dettagli/progetto-01.html" data-project="1" href="dettagli/progetto-01.html">
+              <div class="card-image symbol"><img alt="Simbolo geometrico circolare in bianco e nero" loading="lazy" src="assets/IMG_20261227_154107_168.jpg" /></div>
+              <div class="card-meta">01 · PRATICHE E IDEE <span>↗</span></div>
+              <h3>Progetti</h3>
+              <p>Incontri, collaborazioni e forme di sperimentazione.</p>
+            </a><a aria-haspopup="dialog" class="card" data-detail="dettagli/progetto-02.html" data-project="2" href="dettagli/progetto-02.html">
+              <div class="card-image sun"><img alt="Nove soli illustrati in stile antico" loading="lazy" src="assets/IMG_20261227_154101_411.jpg" /></div>
+              <div class="card-meta">02 · DOMANDE E SGUARDI <span>↗</span></div>
+              <h3>Ricerche</h3>
+              <p>Tracce, connessioni e nuove prospettive da indagare.</p>
+            </a><a aria-haspopup="dialog" class="card" data-detail="dettagli/progetto-03.html" data-project="3" href="dettagli/progetto-03.html">
+              <div class="card-image rings"><img alt="Anelli disegnati a mano" loading="lazy" src="assets/IMG_20261227_154103_352.jpg" /></div>
+              <div class="card-meta">03 · ASCOLTO E CURA <span>↗</span></div>
+              <h3>Clinica e Studio</h3>
+              <p>Uno spazio protetto per dare forma all’esperienza.</p>
+            </a><a aria-haspopup="dialog" class="card" data-detail="dettagli/progetto-04.html" data-project="4" href="dettagli/progetto-04.html">
+              <div class="card-image"><img alt="Illustrazioni di soli antichi" loading="lazy" src="assets/IMG_20261227_154101_411.jpg" /></div>
+              <div class="card-meta">04 · ESEMPIO DI PROGETTO <span>↗</span></div>
+              <h3>Tracce e simboli</h3>
+              <p>Spazio dimostrativo per un futuro progetto.</p>
+            </a><a aria-haspopup="dialog" class="card" data-detail="dettagli/progetto-05.html" data-project="5" href="dettagli/progetto-05.html">
+              <div class="card-image"><img alt="Forme circolari intrecciate" loading="lazy" src="assets/IMG_20261227_154103_352.jpg" /></div>
+              <div class="card-meta">05 · ESEMPIO DI PROGETTO <span>↗</span></div>
+              <h3>Geometrie interiori</h3>
+              <p>Spazio dimostrativo per un futuro progetto.</p>
+            </a><a aria-haspopup="dialog" class="card" data-detail="dettagli/progetto-06.html" data-project="6" href="dettagli/progetto-06.html">
+              <div class="card-image"><img alt="Simbolo geometrico" loading="lazy" src="assets/IMG_20261227_154107_168.jpg" /></div>
+              <div class="card-meta">06 · ESEMPIO DI PROGETTO <span>↗</span></div>
+              <h3>Mappe di senso</h3>
+              <p>Spazio dimostrativo per un futuro progetto.</p>
+            </a></div>
+        </div>
+      </section>
+      <section class="research-section" id="ricerche">
+        <div class="section-num">03 / RICERCHE</div>
+		<!--<span class="eyebrow">APPUNTI DI RICERCA</span>-->
+        <h2>Tracce di <em>pensiero</em></h2>
+        <p class="research-intro">Una raccolta aperta di riflessioni, letture e percorsi di indagine.</p>
+        <div class="research-list"><a aria-haspopup="dialog" class="research-link" data-detail="dettagli/ricerca-01.html" href="dettagli/ricerca-01.html">
+            <article class="research-item"><span class="research-index">01 / APPUNTO</span>
+              <div>
+                <h3>Il linguaggio dei simboli</h3>
+                <p>Appunti sulle immagini che attraversano la nostra esperienza.</p>
+              </div><img alt="Illustrazione di ricerca" loading="lazy" src="assets/IMG_20261227_154101_411.jpg" />
+            </article>
+          </a><a aria-haspopup="dialog" class="research-link" data-detail="dettagli/ricerca-02.html" href="dettagli/ricerca-02.html">
+            <article class="research-item"><span class="research-index">02 / APPUNTO</span>
+              <div>
+                <h3>Geometrie dell’esperienza</h3>
+                <p>Riflessioni sulle forme, sui legami e sui passaggi.</p>
+              </div><img alt="Illustrazione di ricerca" loading="lazy" src="assets/IMG_20261227_154103_352.jpg" />
+            </article>
+          </a><a aria-haspopup="dialog" class="research-link" data-detail="dettagli/ricerca-03.html" href="dettagli/ricerca-03.html">
+            <article class="research-item"><span class="research-index">03 / APPUNTO</span>
+              <div>
+                <h3>Mappe dell’immaginario</h3>
+                <p>Tracce di ricerca tra interpretazione e possibilità.</p>
+              </div><img alt="Illustrazione di ricerca" loading="lazy" src="assets/IMG_20261227_154107_168.jpg" />
+            </article>
+          </a><a aria-haspopup="dialog" class="research-link" data-detail="dettagli/ricerca-04.html" href="dettagli/ricerca-04.html">
+            <article class="research-item"><span class="research-index">04 / APPUNTO</span>
+              <div>
+                <h3>Soglie e trasformazioni</h3>
+                <p>Una ricerca aperta sul cambiamento e sulle sue rappresentazioni.</p>
+              </div><img alt="Illustrazione di ricerca" loading="lazy" src="assets/sun.png" />
+            </article>
           </a></div>
       </section>
-      <section class="quote" id="ricerche"><span class="eyebrow">APPUNTI DI RICERCA</span>
-        <p>“Ogni simbolo è una porta.<br>Ogni domanda, <em>un inizio.</em>”</p><span class="small">TRA METODO, INTUIZIONE E SCOPERTA</span>
-      </section>
-      <section class="studio" id="clinica">
-        <div><span class="eyebrow">CLINICA E STUDIO</span>
-          <h2>Uno spazio<br>per <em>ascoltarsi.</em></h2>
-          <p>La relazione come luogo di esplorazione, consapevolezza e possibilità. Un percorso costruito con attenzione ai tempi e all’unicità di ogni persona.</p><a class="pill" href="#contatti">Richiedi informazioni ↗</a>
-        </div>
-        <div class="studio-art"><img src="assets/IMG_20261227_154103_352.jpg" alt="Cerchi intrecciati a matita" loading="lazy"></div>
+      <section class="clinic-statement" id="clinica"><span class="eyebrow">04 / CLINICA E STUDIO</span>
+        <h2>Uno spazio<br />per <em>ascoltarsi</em></h2>
+        <p>La relazione come luogo di esplorazione, consapevolezza e possibilità. Un percorso costruito con attenzione ai tempi e all’unicità di ogni persona.</p>
+		<!--<a class="text-link" href="#contatti">Richiedi informazioni ↗</a>-->
       </section>
       <footer id="contatti"><span class="eyebrow">05 / CONTATTI</span>
-        <h2>Restiamo<br><em>in contatto.</em></h2>
+        <h2>Parliamone<br /><em>insieme</em></h2>
         <p>Per informazioni, proposte e collaborazioni.</p>
-		<p>Carolina Camurati</p>
-		<p>Milano · Italy</p>
-		<p>email@email.com</p>
-		<a class="footer-link" href="mailto:contatti@esempio.it">Scrivimi ↗</a>
-        <div class="bottom"><span>CAROLINA CAMURATI · PSICOLOGA E PSICOTERAPEUTA</span><span>© 2026</span><a href="#inizio">TORNA SU ↑</a></div>
+        <ul class="contact-details">
+          <li><span aria-hidden="true" class="contact-icon">⌖</span><span>Milano</span></li>
+          <li><span aria-hidden="true" class="contact-icon">✉</span><span><strong>c.camurati@email.eu</strong></span></li>
+          <li><span aria-hidden="true" class="contact-icon">☎</span><span><strong>+39 123 4567 890</strong></span></li>
+        </ul>
+        <form class="contact-form" id="contact-form" novalidate="">
+          <div class="form-row">
+            <div class="field"><label for="contact-name">Nome e cognome <span aria-hidden="true">*</span></label><input aria-describedby="name-error" autocomplete="name" id="contact-name" maxlength="100" name="name" required="" type="text" /><small aria-live="polite" class="error" id="name-error"></small></div>
+            <div class="field"><label for="contact-email">Email <span aria-hidden="true">*</span></label><input aria-describedby="email-error" autocomplete="email" id="contact-email" maxlength="254" name="email" required="" type="email" /><small aria-live="polite" class="error" id="email-error"></small></div>
+          </div>
+          <div class="field"><label for="contact-subject">Oggetto <span aria-hidden="true">*</span></label><input aria-describedby="subject-error" id="contact-subject" maxlength="150" name="subject" required="" type="text" /><small aria-live="polite" class="error" id="subject-error"></small></div>
+          <div class="field"><label for="contact-message">Messaggio <span aria-hidden="true">*</span></label><textarea aria-describedby="message-error" id="contact-message" maxlength="5000" name="message" required="" rows="6"></textarea><small aria-live="polite" class="error" id="message-error"></small></div>
+          <p class="form-note">Non inserire informazioni sanitarie, diagnosi o altri dati sensibili nel messaggio.</p>
+          <div class="consent"><input aria-describedby="consent-error" id="contact-consent" name="consent" required="" type="checkbox" /><label for="contact-consent">Dichiaro di aver preso visione dell'<a href="privacy.html" rel="noopener noreferrer" target="_blank">Informativa sulla privacy policy</a>, che fornisce dettagli approfonditi sul trattamento dei miei dati personali in conformità al Regolamento 2016/679 (GDPR).</label></div><small aria-live="polite" class="error" id="consent-error"></small>
+          <button class="pill submit" type="submit">Invia ↗</button>
+          <p aria-live="polite" class="form-status" id="form-status" role="status"></p>
+        </form>
+        <div class="bottom"><span>CAROLINA CAMURATI · P.IVA 000000000</span><a href="privacy.html">PRIVACY POLICY</a><a href="cookie-policy.html">COOKIE POLICY</a><button class="footer-cookie-settings" id="cookie-footer-settings" type="button">PREFERENZE COOKIE</button><span>© 2026</span><a href="#inizio">TORNA SU ↑</a></div>
       </footer>
     </main>
-    <script src="script.js"></script>
+    <div class="cookie-overlay" hidden="" id="cookie-overlay">
+      <section aria-labelledby="cookie-heading" aria-modal="true" class="cookie-dialog" role="dialog">
+        <div class="cookie-kicker" id="cookie-heading">PRIVACY POLICY</div>
+        <div id="cookie-intro">
+          <p>Utilizziamo solo le tecnologie necessarie al funzionamento del sito. Con il tuo consenso potremo attivare servizi di terze parti per statistiche e advertising. Puoi scegliere e modificare le preferenze in qualsiasi momento.</p>
+          <div class="cookie-actions"><button class="cookie-primary" id="cookie-accept" type="button">Accetta tutti</button><button id="cookie-reject" type="button">Rifiuta non necessari</button><button id="cookie-settings" type="button">Settings</button></div>
+        </div>
+        <div hidden="" id="cookie-options">
+          <p>Personalizza le categorie. I cookie necessari restano sempre attivi.</p><label class="cookie-option"><span><strong>Cookie necessari</strong><small>Funzionamento del sito e salvataggio delle preferenze.</small></span><input aria-label="Cookie necessari sempre attivi" checked="" disabled="" type="checkbox" /></label><label class="cookie-option"><span><strong>Terze parti · Statistiche</strong><small>Analisi delle visite, solo se il servizio viene attivato.</small></span><input id="cookie-statistics" type="checkbox" /></label><label class="cookie-option"><span><strong>Terze parti · Advertising</strong><small>Pubblicità e misurazione, solo se il servizio viene attivato.</small></span><input id="cookie-advertising" type="checkbox" /></label>
+          <div class="cookie-actions"><button class="cookie-primary" id="cookie-save" type="button">Salva preferenze</button><button id="cookie-back" type="button">Indietro</button></div>
+        </div>
+        <p class="cookie-footer">Leggi la <a href="cookie-policy.html" rel="noopener" target="_blank">Cookie Policy</a>.</p>
+      </section>
+    </div>
+    <script defer="" src="script/cookie-consent.js"></script>
+    <script defer="" src="script/script.js"></script>
+    <script defer="" src="script/project-modal.js"></script>
+    <div class="project-overlay" hidden="" id="project-overlay">
+      <section aria-label="Approfondimento" aria-modal="true" class="project-dialog detail-dialog" role="dialog"><button aria-label="Chiudi approfondimento" class="project-close" type="button">×</button><iframe id="detail-frame" loading="eager" title="Pagina di approfondimento"></iframe></section>
+    </div>
   </body>
 </html>
